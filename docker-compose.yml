@@ -2,6 +2,8 @@ name: foodgram-sprint10
 services:
   selenoid:
     image: aerokube/selenoid:1.11.3
+    environment:
+      DOCKER_API_VERSION: '1.45'
     command: ["-conf", "/etc/selenoid/browsers.json", "-container-network", "foodgram-sprint10_default"]
     ports:
       - "127.0.0.1:4444:4444"
