@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1423","Регистрация ведёт к форме входа (signin-url)","test","2026-12-29","passed","2026-12-29","TestSignUp","test_signup","",""
+"","2229","Создание рецепта (recipe-title)","test","2026-12-29","passed","2026-12-29","TestCreateRecipe","test_create_recipe","",""
+"","1063","Успешный вход (logout-visible)","test","2026-12-29","passed","2026-12-29","TestSignIn","test_signin","",""
+"","1541","Успешный вход (recipes-url)","test","2026-12-29","passed","2026-12-29","TestSignIn","test_signin","",""
+"","1508","Регистрация ведёт к форме входа (signin-form)","test","2026-12-29","passed","2026-12-29","TestSignUp","test_signup","",""
+"","2409","Создание рецепта (card-visible)","test","2026-12-29","passed","2026-12-29","TestCreateRecipe","test_create_recipe","",""
